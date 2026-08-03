@@ -1,0 +1,3 @@
+Conclusion
+
+The analysis shows that attendance has an effect on student performance. Students with higher attendance generally achieved better final scores. Some students with attendance below 75% were also identified as being at risk of failing. The charts helped visualize the score distribution, average scores by course, and the relationship between attendance and final scores.
